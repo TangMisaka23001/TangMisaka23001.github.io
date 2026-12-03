@@ -63,7 +63,7 @@ networks:
 
 检测频率统一设成 60 秒。面板长这样：
 
-![Uptime Kuma 监控面板](https://pomf2.lain.la/f/t1c62jqs.png)
+![Uptime Kuma 监控面板](/images/blog/uptime-kuma-panel.png)
 
 Uptime Kuma 值得单独说一嘴的功能是**证书和域名有效期监控**：每个监控项都会顺带记录 TLS 证书的到期时间和域名的剩余天数。LetsEncrypt 证书 90 天一轮续签，域名一年一续，这两样只要有一个忘了续，站点就会毫无征兆地开始报证书错误——提前三十天看到“证书有效期 70 天”这种数字，比事后排查省事太多。
 
@@ -73,7 +73,7 @@ Uptime Kuma 自带 Telegram、Discord、Slack、Webhook 等一堆通知渠道，
 
 控制台长这样：
 
-![Cloudflare 邮件发送控制台](https://pomf2.lain.la/f/9hd3x36r.png)
+![Cloudflare 邮件发送控制台](/images/blog/cloudflare-email-sending.png)
 
 配置过程大致是四步：
 
